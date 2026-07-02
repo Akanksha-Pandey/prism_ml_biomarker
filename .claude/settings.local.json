@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m venv .venv)",
+      "Bash(source .venv/bin/activate)",
+      "Bash(pip install -r requirements.txt)",
+      "Bash(python -m ipykernel install --user --name prism-ml-biomarker --display-name \"Python \\(prism-ml-biomarker\\)\")",
+      "Bash(conda env list)",
+      "Bash(pip install gseapy)",
+      "Bash(/Users/akanksha/Documents/Claude/Projects/Job_search/prism-ml-biomarker/.venv/bin/pip install gseapy)",
+      "Bash(pip install statsmodels)",
+      "Bash(/Users/akanksha/Documents/Claude/Projects/Job_search/prism-ml-biomarker/.venv/bin/pip install statsmodels)"
+    ]
+  }
+}

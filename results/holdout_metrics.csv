@@ -1,0 +1,2 @@
+model,params,rmse,r2,mae
+Gradient Boosting,"{'learning_rate': 0.05, 'max_depth': 3, 'min_samples_leaf': 4, 'n_estimators': 200}",0.10035622557371171,0.14862487418283044,0.07536814454248178

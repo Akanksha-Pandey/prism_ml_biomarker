@@ -1,0 +1,4 @@
+drug,mechanism,biomarker,flag_rank,pathway_rank,pathway_gene,best_rank
+AZ-628,RAF / MAPK,BRAF,107,1,ETV4,1
+DABRAFENIB,RAF / MAPK,BRAF,3,19,EGR3,3
+IDASANUTLIN,p53 pathway,TP53,1,2,CDKN1A,1

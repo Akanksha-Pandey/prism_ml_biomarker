@@ -1,0 +1,2 @@
+model,params,rmse,r2,mae
+RandomForest,"{'max_features': 'sqrt', 'min_samples_leaf': 2, 'n_estimators': 400}",0.09776036983646325,0.19209928738216253,0.07459256032954827

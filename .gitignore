@@ -1,0 +1,44 @@
+# Data files (too large for git; see data/README.md for download instructions)
+# Raw DepMap/PRISM downloads and the processed feature matrices are regenerable
+data/**/*.csv
+data/**/*.tsv
+data/**/*.gz
+data/*.csv
+data/*.tsv
+data/*.gz
+# ...but keep the small computed summary tables that document the results
+!data/processed/cv_results.csv
+!data/processed/holdout_metrics.csv
+!data/processed/holdout_comparison.csv
+!data/processed/consensus_ranking.csv
+!data/processed/lineage_deconfound.csv
+!data/processed/multi_drug_summary.csv
+!data/processed/multi_drug_mechanism_recovery.csv
+!data/processed/gini_*.csv
+!data/processed/feature_metadata.csv
+
+# Trained models (regenerable by running the notebooks)
+models/*.joblib
+models/**/*.joblib
+results/*.sav
+results/*.pkl
+results/*.joblib
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
